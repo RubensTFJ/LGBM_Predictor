@@ -1,0 +1,47 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.so
+
+# --- Virtual environments ---
+venv/
+.env/
+.venv/
+ENV/
+env.bak/
+
+# --- IDE / Editors ---
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# --- Jupyter / Notebooks ---
+.ipynb_checkpoints/
+
+# --- Logs / Outputs ---
+*.log
+logs/
+*.tmp
+*.bak
+
+# --- Models / Data (optional) ---
+models/
+data/
+*.csv
+*.h5
+*.pkl
+*.joblib
+
+# --- OS / Misc ---
+.DS_Store
+Thumbs.db
+
+# --- PyInstaller / Packaging ---
+build/
+dist/
+*.egg-info/
+*.egg
